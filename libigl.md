@@ -82,5 +82,18 @@ A *nb_edges* vector of `int` such that EMAP(i + nb_faces $\times$ c)} is the uni
   <img alt="A drawing of the data stored in matrices uE, EMAP and the vector uE2E" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/27895972-cf3e-4883-b880-0f97fe39007b" style="width: 1294px;">
 </picture>
 
+## `EF` : edge flaps
+
+I didn't use them but may be useful
+
+## `EI` : edge flaps corners
+
+I didn't use them but may be useful
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/1aca4605-3c32-4e48-a972-7c2268b64622">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/f256ccbf-7459-4ea8-85ee-69e1a5cdc353">
+  <img alt="A drawing of the data stored in matrices EF and EI " src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/f256ccbf-7459-4ea8-85ee-69e1a5cdc353" style="width: 906px;">
+</picture>
 
 
