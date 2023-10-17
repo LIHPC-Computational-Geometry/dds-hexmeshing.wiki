@@ -32,7 +32,7 @@ A *nb_faces* by 3 matrix of `int`. Each row i represent a face, with the vertice
 
 ## `TT` : triangle-triangle adjacency
 
-A nb_faces by 3 matrix of integers. At (i,local_edge) is the face index of the neighbor of face i on its local_edge. i $\in$ [0,nb_faces-1] ; local_edge $\in \{0,1,2\}$ ; TT(i,local_edge) $\in$ [0,nb_faces-1]
+A *nb_faces* by 3 matrix of `int`. At (i,local_edge) is the face index of the neighbor of face i on its local_edge. i $\in$ [0,nb_faces-1] ; local_edge $\in \{0,1,2\}$ ; TT(i,local_edge) $\in$ [0,nb_faces-1]
 
 :warning: TT and TTi are the only data structure where libigl defines local edge $x$ as the local edge between corner $x$ and $(x+1)\%3$. For E, EMAP, uE2E, EF, EI, local edge $x$ is the local edge opposite to corner $x$.
 
@@ -44,7 +44,7 @@ A nb_faces by 3 matrix of integers. At (i,local_edge) is the face index of the n
 
 ## `TTi` : inverse triangle-triangle adjacency
 
-A nb_faces by 3 matrix of integers. At (i,local_edge) is the local edge of face TT(i,local_edge) to go back to face i. i $\in$ [0,nb_faces-1] ; local_edge $\in \{0,1,2\}$ ; TTi(i,local_edge) $\in \{0,1,2\}$
+A *nb_faces* by 3 matrix of `int`. At (i,local_edge) is the local edge of face TT(i,local_edge) to go back to face i. i $\in$ [0,nb_faces-1] ; local_edge $\in \{0,1,2\}$ ; TTi(i,local_edge) $\in \{0,1,2\}$
 
 :warning: TT and TTi are the only data structure where libigl defines local edge $x$ as the local edge between corner $x$ and $(x+1)\%3$. For E, EMAP, uE2E, EF, EI, local edge $x$ is the local edge opposite to corner $x$.
 
@@ -54,5 +54,14 @@ A nb_faces by 3 matrix of integers. At (i,local_edge) is the local edge of face 
   <img alt="A drawing of the data stored in matrix TTi" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/de238fe3-4e0c-40bf-8163-0ffaf06cd2f7" style="width: 796px;">
 </picture>
 
+## `E` : oriented edges
+
+A *nb_edges* (= *nb_faces* $\times$ 3) by 2 matrix of `int`. At row i + nb_faces $\times$ c is the edge opposite to vertex F(i,c). The two columns are for beginning and ending vertex index. i is a face index $\in$ [0,nb_faces-1] ; c is a corner $\in \{0,1,2\}$ ; {E(i + nb_faces $\times$ c,0),E(i + nb_faces $\times$ c,1)} $\in$ [0,nb_vertices-1]
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/5993d442-52b5-441b-9dc0-e4850a42d2c5">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/0313ba04-5943-4542-bb63-2bdf871c1489">
+  <img alt="A drawing of the data stored in matrix E" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/0313ba04-5943-4542-bb63-2bdf871c1489" style="width: 1136px;">
+</picture>
 
 
