@@ -42,3 +42,17 @@ A nb_faces by 3 matrix of integers. At (i,local_edge) is the face index of the n
   <img alt="A drawing of the data stored in matrix TT" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/5878b3a4-b8e9-43ef-b16c-ecf535c2b1e2" style="width: 797px;">
 </picture>
 
+## `TTi` : inverse triangle-triangle adjacency
+
+A nb_faces by 3 matrix of integers. At (i,local_edge) is the local edge of face TT(i,local_edge) to go back to face i. i $\in$ [0,nb_faces-1] ; local_edge $\in \{0,1,2\}$ ; TTi(i,local_edge) $\in \{0,1,2\}$
+
+:warning: TT and TTi are the only data structure where libigl defines local edge $x$ as the local edge between corner $x$ and $(x+1)\%3$. For E, EMAP, uE2E, EF, EI, local edge $x$ is the local edge opposite to corner $x$.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/53d59338-c21b-4799-8e55-558234a65488">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/de238fe3-4e0c-40bf-8163-0ffaf06cd2f7">
+  <img alt="A drawing of the data stored in matrix TTi" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/de238fe3-4e0c-40bf-8163-0ffaf06cd2f7" style="width: 796px;">
+</picture>
+
+
+
