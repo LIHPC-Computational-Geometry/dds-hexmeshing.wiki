@@ -96,4 +96,19 @@ I didn't use them but may be useful
   <img alt="A drawing of the data stored in matrices EF and EI " src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/f256ccbf-7459-4ea8-85ee-69e1a5cdc353" style="width: 906px;">
 </picture>
 
+## `VF` : vertex-face adjacency
+
+VF[v][n] is the n-th neighbor of vertex v. The face at a given row (a given vertex) are sorted by ascending index order.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/d7421fd7-c7d3-428f-ab75-df05bdf13fb2">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/3232d5eb-7e9b-49da-a2b6-a39fb29dc404">
+  <img alt="A drawing of the data stored in vector VF" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/3232d5eb-7e9b-49da-a2b6-a39fb29dc404" style="width: 993px;">
+</picture>
+
+
+
+
+
+
 
