@@ -64,4 +64,23 @@ A *nb_edges* (= *nb_faces* $\times$ 3) by 2 matrix of `int`. At row i + nb_faces
   <img alt="A drawing of the data stored in matrix E" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/0313ba04-5943-4542-bb63-2bdf871c1489" style="width: 1136px;">
 </picture>
 
+## `uE` : unique edges
+
+A *nb_uedges* = *nb_edges*/2 by 2 matrix of `int`. The two columns are for vertex indices.
+
+## `EMAP` : oriented edge to unique edge
+
+A *nb_edges* vector of `int` such that EMAP(i + nb_faces $\times$ c)} is the unique edge corresponding to the row (i + nb_faces $\times$ c) of E.
+
+## `uE2E` : unique edge to oriented edges
+
+*nb_uedges* vectors of size-2 vectors. Each value is directed edge (a row number of E).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/606c7958-42c5-4e4d-b8bc-6d25f672c57b">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/27895972-cf3e-4883-b880-0f97fe39007b">
+  <img alt="A drawing of the data stored in matrices uE, EMAP and the vector uE2E" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/27895972-cf3e-4883-b880-0f97fe39007b" style="width: 1294px;">
+</picture>
+
+
 
