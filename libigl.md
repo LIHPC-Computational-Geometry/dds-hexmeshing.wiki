@@ -106,9 +106,15 @@ VF[v][n] is the n-th neighbor of vertex v. The face at a given row (a given vert
   <img alt="A drawing of the data stored in vector VF" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/3232d5eb-7e9b-49da-a2b6-a39fb29dc404" style="width: 993px;">
 </picture>
 
+## `VFi` : inverse vertex-face adjacency
 
+VFi[v][n] is the corner of VF[v][n] where v is.
 
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/c058b169-bac1-4228-b61f-a8a0a815d1fb">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/2d40296a-1c67-42a9-9a70-ffef4abb6944">
+  <img alt="A drawing of the data stored in vector VFi" src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/2d40296a-1c67-42a9-9a70-ffef4abb6944" style="width: 648px;">
+</picture>
 
 
 
