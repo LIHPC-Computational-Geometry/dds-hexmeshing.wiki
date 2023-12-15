@@ -36,7 +36,7 @@ Store a polycube labeling (+/-{X,Y,Z} association to each surface triangle)
 
 ## `hex_mesh`
 
-Sore an hexahedral mesh
+Store an hexahedral mesh
 
 # Algorithms
 
