@@ -18,6 +18,24 @@ Installation should be just a matter of:
 
 To interact with the data folder from the command line (like in the README), move to the `cli/` subfolder. The `python/` subfolder contains script showing how to interact directly with Python, for complex operations applied once.
 
+HexMeshWorkshop is just a set of wrappers, dependencies must be installed manually and the path to the executables must be given through `settings.json`.
+
+Dependency | Notes | Required for
+-----------|-------|-------------
+[automatic_polycube](https://github.com/LIHPC-Computational-Geometry/automatic_polycube) | labeling algorithm. not public yet | most of the things
+[Mayo](https://github.com/fougue/mayo) | CAD viewer | `view` called on a `CAD` data folder
+[Graphite](https://github.com/BrunoLevy/GraphiteThree) | mesh processing platform | `view` called on a `tet_mesh` data folder
+[Gmsh](http://gmsh.info/) | mesh generation | `Gmsh` script
+[fastbndpolycube](https://github.com/fprotais/fastbndpolycube) | surface polycube generation from a labeling | `fastbndpolycube` script or `view --what fastbndpolycube` called on a `labeling` data folder
+[preprocess_polycube](https://github.com/fprotais/preprocess_polycube) | tet mesh preprocessing for a given labeling | not needed in the pipeline but called by the `preprocess_polycube` script
+[HexBox](https://github.com/cg3hci/HexBox) | interactive hex mesh creation/edition | `HexBox` script
+[evocube](https://github.com/LIHPC-Computational-Geometry/evocube) | labeling algorithm | `evocube` script
+[ovm.io](https://github.com/LIHPC-Computational-Geometry/ovm.io) | conversion tool for the OVM file format | to convert the output of `AlgoHex` (while calling `view` for ex.)
+[AlgoHex](https://github.com/cgg-bern/AlgoHex) | hex mesh generation | `AlgoHex` script
+[polycube_withHexEx](https://github.com/fprotais/polycube_withHexEx) | hex mesh extraction from polycube labelings | `polycube_withHexEx` script
+[robustPolycube](https://github.com/fprotais/robustPolycube) | hex mesh extraction from polycube labelings | `robustPolycube` script
+[marchinghex](https://github.com/fprotais/marchinghex) | grid-based hex meshing | `marchinghex` script
+
 # Tutorial
 
 # Subfolder types
