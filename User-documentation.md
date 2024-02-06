@@ -7,7 +7,7 @@
 
 # Installation
 
-For Python environment management, I'm testing [Rye](https://github.com/mitsuhiko/rye), which is still experimental.
+I'm using [Rye](https://github.com/mitsuhiko/rye), the hassle-free Python experience.
 
 Installation should be just a matter of:
 
