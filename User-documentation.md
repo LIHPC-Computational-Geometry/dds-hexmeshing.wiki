@@ -7,18 +7,8 @@
 
 # Installation
 
-I'm using [Rye](https://github.com/mitsuhiko/rye), the hassle-free Python experience.
-
-Installation should be just a matter of:
-
-1. Install Rye on your system
-2. Go to your copy of HexMeshWorkshop
-3. `rye sync`
-4. `rye shell` to launch the Python environment
-
-To interact with the data folder from the command line (like in the README), move to the `cli/` subfolder. The `python/` subfolder contains script showing how to interact directly with Python, for complex operations applied once.
-
-HexMeshWorkshop is just a set of wrappers, dependencies must be installed manually and the path to the executables must be given through `settings.json`.
+> [!IMPORTANT]
+> HexMeshWorkshop is just a set of wrappers, **dependencies must be installed manually** and the path to the executables must be given through `settings.json`.
 
 Dependency | Notes | Required for
 -----------|-------|-------------
@@ -35,6 +25,17 @@ Dependency | Notes | Required for
 [polycube_withHexEx](https://github.com/fprotais/polycube_withHexEx) | hex mesh extraction from polycube labelings | `polycube_withHexEx` script
 [robustPolycube](https://github.com/fprotais/robustPolycube) | hex mesh extraction from polycube labelings | `robustPolycube` script
 [marchinghex](https://github.com/fprotais/marchinghex) | grid-based hex meshing | `marchinghex` script
+
+For HexMeshWorkshop itself, I'm using [Rye](https://github.com/mitsuhiko/rye), the hassle-free Python experience. It's an all-in-one tool for environment management, Python version management, package building and management, code linting and formatting. See [all commands you have access to](https://rye-up.com/guide/commands/) in a single executable.
+
+Installation should be just a matter of:
+
+1. [Install Rye](https://rye-up.com/guide/installation/) on your system
+2. Go to your copy of HexMeshWorkshop
+3. `rye sync` to create/update the virtualenv based on `pyproject.toml`
+4. `source .venv/bin/activate` to activate the virtualenv
+
+To interact with the data folder from the command line (like in the README), move to the `cli/` subfolder. The `python/` subfolder contains script showing how to interact directly with Python, for complex operations applied once.
 
 # Tutorial
 
