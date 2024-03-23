@@ -26,7 +26,7 @@ Dependency | Notes | Required for
 [robustPolycube](https://github.com/fprotais/robustPolycube) | hex mesh extraction from polycube labelings | `robustPolycube` script
 [marchinghex](https://github.com/fprotais/marchinghex) | grid-based hex meshing | `marchinghex` script
 
-For HexMeshWorkshop itself, I'm using [Rye](https://github.com/mitsuhiko/rye), the hassle-free Python experience. It's an all-in-one tool for environment management, Python version management, package building and management, code linting and formatting. See [all commands you have access to](https://rye-up.com/guide/commands/) in a single executable.
+For HexMeshWorkshop itself, I'm using [Rye](https://github.com/astral-sh/rye), the hassle-free Python experience. It's an all-in-one tool for environment management, Python version management, package building and management, code linting and formatting. See [all commands you have access to](https://rye-up.com/guide/commands/) in a single executable.
 
 Installation should be just a matter of:
 
