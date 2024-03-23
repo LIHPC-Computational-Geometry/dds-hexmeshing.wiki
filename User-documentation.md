@@ -35,7 +35,7 @@ Installation should be just a matter of:
 3. `rye sync` to create/update the virtualenv based on `pyproject.toml`
 4. `source .venv/bin/activate` to activate the virtualenv
 
-To interact with the data folder from the command line (like in the README), move to the `cli/` subfolder. The `python/` subfolder contains script showing how to interact directly with Python, for complex operations applied once.
+To interact with the data folder from the command line (like in the README), move to the `from_cli/` subfolder. The `from_python/` subfolder contains script showing how to interact directly with Python, for complex operations applied once.
 
 # Tutorial
 
