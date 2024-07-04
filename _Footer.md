@@ -3,7 +3,7 @@
 &emsp;&emsp;
 <a href="https://www.cea.fr/english"><img src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/d3b8b2fe-337c-46a9-b7f2-5687e93b7047" alt="CEA ISAS" height="50px"/></a>
 &emsp;&emsp;
-<a href="https://www-lihpc.cea.fr/en/index.html"><img src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/1e19e3b3-aee5-4cdd-84ae-afe4c32fbc0f" alt="LIHPC" height="45px"/></a>
+<a href="https://www-lihpc.cea.fr/en/index.html"><img src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/7980449e-4c1a-4ed1-8dee-e52e49b844b9" alt="LIHPC" height="45px"/></a>
 &emsp;&emsp;
 <a href="https://www.salome-platform.org/"><img src="https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/assets/94627691/bcdd0468-5483-48af-a9af-1dafd703b163" alt="SALOME" height="40px"/></a>
 </p>
