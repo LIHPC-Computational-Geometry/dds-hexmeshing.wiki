@@ -26,11 +26,11 @@ Dependency | Notes | Required for
 [robustPolycube](https://github.com/fprotais/robustPolycube) | hex mesh extraction from polycube labelings | `robustPolycube` script
 [marchinghex](https://github.com/fprotais/marchinghex) | grid-based hex meshing | `marchinghex` script
 
-For HexMeshWorkshop itself, I'm using [Rye](https://github.com/astral-sh/rye), the hassle-free Python experience. It's an all-in-one tool for environment management, Python version management, package building and management, code linting and formatting. See [all commands you have access to](https://rye-up.com/guide/commands/) in a single executable.
+For HexMeshWorkshop itself, I'm using [Rye](https://github.com/astral-sh/rye), the hassle-free Python experience. It's an all-in-one tool for environment management, Python version management, package building and management, code linting and formatting. See [all commands you have access to](https://rye-up.com/guide/commands/) in a single executable!
 
 Installation should be just a matter of:
 
-1. [Install Rye](https://rye-up.com/guide/installation/) on your system
+1. [Install Rye](https://rye.astral.sh/guide/installation/) on your system
 2. Go to your copy of HexMeshWorkshop
 3. `rye sync` to create/update the virtualenv based on `pyproject.toml`
 4. `source .venv/bin/activate` to activate the virtualenv
