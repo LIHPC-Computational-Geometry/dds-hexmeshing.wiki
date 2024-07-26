@@ -37,6 +37,9 @@ Installation should be just a matter of:
 
 To interact with the data folder from the command line (like in the README), move to the `from_cli/` subfolder. The `from_python/` subfolder contains script showing how to interact directly with Python, for complex operations applied once.
 
+> [!WARNING]
+> The code, config and CLI will completely change soon (project renamed `dds`, see WIP [`yaml-based`](https://github.com/LIHPC-Computational-Geometry/HexMeshWorkshop/tree/yaml-based) branch)
+
 # Tutorial
 
 # Subfolder types
