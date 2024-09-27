@@ -19,7 +19,7 @@ There is also an executable for their [untangler (Edge-Cone Rectification)](http
 
 ## Input file format
 
-The required file format for the `polycut.exe` input is VTU (.vtu).
+The required file format for the `polycut.exe` inputs is VTU (.vtu): VTKFile of type UnstructuredGrid and version 0.1.
 
 They provide a MEDIT-to-VTU converter, `mesh2vtu.exe`.
 
@@ -27,7 +27,7 @@ They provide a MEDIT-to-VTU converter, `mesh2vtu.exe`.
 > This is not written in their README : the input MEDIT tetrahedral mesh must contain the surface (triangle) mesh in the same file. See [this program](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/extract_surface.cpp) and [this commit](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/commit/d253a60ef00cb1a73c82c097a9e2ae23f84a9eda) to generate such a mesh with [Geogram](https://github.com/BrunoLevy/geogram).
 
 > [!NOTE]
-> Provided .vtu example meshes have raw binary embedded. [meshio](https://github.com/nschloe/meshio) can read but cannot write such VTU files (not valid XML, see [issue #483](https://github.com/nschloe/meshio/issues/483#issuecomment-555036891)), but `mesh2vtu.exe` shows that `polycut.exe` accepts other kinds of VTUs, because `mesh2vtu.exe` writes VTUs with a base64 section, instead of embedded raw binary. So meshio could be used to substitute `mesh2vtu.exe`.
+> One of the provided .vtu example meshes (`asm_tets`) have raw binary embedded. [meshio](https://github.com/nschloe/meshio) can read but cannot write such VTU files (not valid XML, see [issue #483](https://github.com/nschloe/meshio/issues/483#issuecomment-555036891)), but `mesh2vtu.exe` and other example meshes shows that `polycut.exe` accepts other kinds of VTUs, those with a base64 section instead of embedded raw binary. So meshio could be used to substitute `mesh2vtu.exe`.
 
 ## Output file format
 
