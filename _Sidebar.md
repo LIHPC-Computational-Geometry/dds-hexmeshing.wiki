@@ -1,10 +1,10 @@
 [[Home]]
 
-# Own work
+**Own work**
 
 - [[dds‐hexmeshing]]
 
-# External
+**External**
 
 - [[Graphite]]
 - [[libigl]]
