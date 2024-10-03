@@ -14,9 +14,17 @@ The best stating point is to flip through "Hex-Mesh Generation and Processing: A
 
 # Polycube-based hexahedral mesh generation
 
+TODO
+
 # Labeling-based polycube generation
+
+TODO
 
 ## Definitions
 
+TODO
+
 ## Approaches
+
+TODO
 
