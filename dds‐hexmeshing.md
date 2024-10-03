@@ -1,6 +1,6 @@
 https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing (= this repo)
 
-dds-hexmeshing is a rewrite of [HexMeshWorkshop (commit f219695)](https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing/tree/f21969513d08282ca95a401451169c790d0e5b37), which was itself a rewrite of [Shared polycube pipeline (commit 9c49b0a)](https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing/tree/9c49b0a860a45d5ead9662dc8f259ca68b7718cb)!
+dds-hexmeshing is a rewrite of [HexMeshWorkshop (last commit f219695)](https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing/tree/f21969513d08282ca95a401451169c790d0e5b37), which was itself a rewrite of [Shared polycube pipeline (last commit 9c49b0a)](https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing/tree/9c49b0a860a45d5ead9662dc8f259ca68b7718cb)!
 
 
 > [!WARNING]
