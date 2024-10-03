@@ -1,0 +1,1 @@
+TODO : document high level asset structure, then fields structure
