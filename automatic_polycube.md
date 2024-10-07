@@ -33,3 +33,7 @@ TODO
 ## Construction
 
 TODO
+
+Turning-points identification
+
+TODO
