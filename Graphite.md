@@ -8,3 +8,6 @@ https://github.com/brunolevy/GraphiteThree
 1. Edit the `autogui.colormaps` variable defined in `GraphiteThree/autogui.lua` to append `{'my_colormap',false}`
 1. Your colormap is now available in Graphite:
 ![Capture d’écran du 2024-09-25 14-52-29](https://github.com/user-attachments/assets/0154ee15-3a3f-4170-b1fd-1b66582b5b36)
+
+> [!NOTE]
+> This exact colormap can be found here : https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/src/labeling_colormap.xpm
