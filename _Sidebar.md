@@ -2,7 +2,7 @@
 
 **Own work**
 
-- [[automatic_polycube]]
+- [[validity‐first‐polycube‐labeling]]
 - [[dds‐hexmeshing]]
 - [[File conversion tools|File-conversion-tools]]
 - [[Nightmare of polycubes|nightmare_of_polycubes]]
