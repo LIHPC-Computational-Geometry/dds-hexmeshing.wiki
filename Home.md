@@ -1,6 +1,6 @@
 This wiki aims at documenting not only this repository, but also other tools, algorithms & data I ([@sebmestrallet](https://github.com/sebmestrallet)) used during my PhD.
 
-- [LIHPC-Computational-Geometry / **automatic_polycube**](https://github.com/LIHPC-Computational-Geometry/automatic_polycube) : main work ([[wiki|automatic_polycube]])
+- [LIHPC-Computational-Geometry / **validity‐first‐polycube‐labeling**](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling) : main work ([[wiki|validity‐first‐polycube‐labeling]])
 - [LIHPC-Computational-Geometry / **dds-hexmeshing**](https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing) : high level interface for data management and comparisons ([[wiki|dds‐hexmeshing]])
 - [LIHPC-Computational-Geometry / **hexex2geogram**](https://github.com/LIHPC-Computational-Geometry/hexex2geogram) : conversion from .hexex ([[wiki|File-conversion-tools#hexex2geogram]])
 - [LIHPC-Computational-Geometry / **vtk2geogram**](https://github.com/LIHPC-Computational-Geometry/vtk2geogram) : conversion from .vtk ([[wiki|File-conversion-tools#vtk2geogram]])
