@@ -1,4 +1,4 @@
-https://github.com/LIHPC-Computational-Geometry/automatic_polycube
+https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling
 
 To build and execute, see the README
 
