@@ -1,3 +1,6 @@
+> [!NOTE]
+> Something wrong? or missing? Feel free to [open an issue with the `wiki` label](https://github.com/LIHPC-Computational-Geometry/dds-hexmeshing/issues/new?labels=wiki).
+
 This wiki aims at documenting not only this repository, but also other tools, algorithms & data I ([@sebmestrallet](https://github.com/sebmestrallet)) used during my PhD.
 
 - [LIHPC-Computational-Geometry / **validity‐first‐polycube‐labeling**](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling) : main work ([[wiki|validity‐first‐polycube‐labeling]])
