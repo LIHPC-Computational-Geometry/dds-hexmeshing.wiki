@@ -6,7 +6,10 @@ Also take a look at what Marco Livesu did: https://github.com/mlivesu/GraphCuts
 
 # Problem formulation
 
-TODO
+In the most general case (see `GeneralGraph_DArraySArraySpatVarying()` in their `example.cpp`), given a set of connected sites and a set of labels, the problem is to assign a label to each site, depending on:
+- the **data cost**, the cost of assigning each site to each label
+- the **smooth cost**, the adjacency cost of pairs of labels
+- the **neighborhood cost**, the proximity of two sites, encouraging the same label for both or not
 
 # Data structures
 
