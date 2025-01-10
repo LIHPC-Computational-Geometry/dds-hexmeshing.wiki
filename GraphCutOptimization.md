@@ -4,6 +4,16 @@ Code with my fixes ([commit d7477e9](https://github.com/LIHPC-Computational-Geom
 
 Also take a look at what Marco Livesu did: https://github.com/mlivesu/GraphCuts
 
+> [!NOTE]
+> Their README mentions the US patent forbidding commercial use:
+> > This software can be used only for research purposes. For commercial purposes, 
+  be aware that there is a US patent on the main algorithm itself:
+> > R. Zabih, Y. Boykov, O. Veksler,
+> > "System and method for fast approximate energy minimization via graph cuts",
+> > United Stated Patent 6,744,923, June 1, 2004
+> 
+> On Google Patents, [US6744923](https://patents.google.com/patent/US6744923B1) is marked as expired, since 2022-03-07.
+
 # Problem formulation
 
 In the most general case (see `GeneralGraph_DArraySArraySpatVarying()` in their `example.cpp`), given a set of connected sites and a set of labels, the problem is to assign a label to each site, depending on:
