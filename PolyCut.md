@@ -14,6 +14,9 @@ There is also an executable for their [untangler (Edge-Cone Rectification)](http
 > Executable provided for Windows only.
 
 > [!IMPORTANT]
+> This is not written in their webpage nor their README: the demo executable `polycut.exe` only processes tet-meshes with < 300k cells.
+
+> [!IMPORTANT]
 > Contrary to what is written in the 8th clause of their software license agreement, the demo is available for **7 days**, not 30.
 > You will need a new Windows VM if you exceed 7 days since first use. Or try to remove the whole 'University of British Columbia' folder inside `Documents\`, which contains `PolyCut\license.dat`?
 
