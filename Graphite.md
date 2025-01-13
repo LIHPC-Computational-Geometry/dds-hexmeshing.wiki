@@ -10,4 +10,4 @@ https://github.com/brunolevy/GraphiteThree
 ![Capture d’écran du 2024-09-25 14-52-29](https://github.com/user-attachments/assets/0154ee15-3a3f-4170-b1fd-1b66582b5b36)
 
 > [!NOTE]
-> This exact colormap can be found here : https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/src/labeling_colormap.xpm
+> This exact colormap can be found here : https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/src/labeling_colormap.xpm
