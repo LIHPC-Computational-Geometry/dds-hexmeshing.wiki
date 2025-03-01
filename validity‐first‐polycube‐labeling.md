@@ -6,19 +6,19 @@ To build and execute, see the README
 
 Geogram provides the [`Application`, `SimpleApplication` and `SimpleMeshApplication` classes](https://github.com/BrunoLevy/geogram/wiki/Applications#application-classes).
 
-On top of that, I created a [`SimpleMeshApplicationExt` class in `include/gui_base.h`](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/include/gui_base.h), to add:
+On top of that, I created a [`SimpleMeshApplicationExt` class in `include/gui_base.h`](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/include/gui_base.h), to add:
 - An overlay with groups of points and groups of edges. All items in a group have the same color, and are displayed/hidden simultaneously.
 - A `ColorArray` class : a vector of colors that can be access both as floats (for ImGui) and as chars (for OpenGL textures).
 - A `update_GL_texture()` to update a texture at runtime
 - A `pick()` function to retrieve the vertex/edge/facet/cell under the cursor. See [discussion #88](https://github.com/BrunoLevy/geogram/discussions/88) and [pull request #102](https://github.com/BrunoLevy/geogram/pull/102) in the Geogram repo.
 
-My [`LabelingViewerApp` (`include/gui_labeling.h`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/include/gui_labeling.h), my [`HexMeshViewerApp` (`app/hex_mesh_viewer.cpp`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/hex_mesh_viewer.cpp) and my [`AreasToTiltApp` (`app/areas_to_tilt.cpp`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/areas_to_tilt.cpp) inherit `SimpleMeshApplicationExt`.
+My [`LabelingViewerApp` (`include/gui_labeling.h`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/include/gui_labeling.h), my [`HexMeshViewerApp` (`app/hex_mesh_viewer.cpp`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/app/hex_mesh_viewer.cpp) and my [`AreasToTiltApp` (`app/areas_to_tilt.cpp`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/app/areas_to_tilt.cpp) inherit `SimpleMeshApplicationExt`.
 
 `LabelingViewerApp` is itself the base of:
-- [`AutomaticPolycubeApp` (`app/automatic_polycube.cpp`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/automatic_polycube.cpp) : add buttons for labeling edition operators
-- [`GraphCutLabelingApp` (`app/graphcut_labeling.cpp`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/graphcut_labeling.cpp) : adjustable graph-cut optimization weights for labeling generation
-- [`HalfedgeMovementsApp` (`app/halfedge_movements.cpp`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/halfedge_movements.cpp) : add buttons to move a halfedge on a surface mesh
-- [`LabelingPainterApp` (`app/labeling_painter.cpp`)](https://github.com/LIHPC-Computational-Geometry/automatic_polycube/blob/main/app/labeling_painter.cpp) : add a label selector as well as buttons for the pencil, bucket fill and pipette tools.
+- [`AutomaticPolycubeApp` (`app/automatic_polycube.cpp`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/app/automatic_polycube.cpp) : add buttons for labeling edition operators
+- [`GraphCutLabelingApp` (`app/graphcut_labeling.cpp`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/app/graphcut_labeling.cpp) : adjustable graph-cut optimization weights for labeling generation
+- [`HalfedgeMovementsApp` (`app/halfedge_movements.cpp`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/app/halfedge_movements.cpp) : add buttons to move a halfedge on a surface mesh
+- [`LabelingPainterApp` (`app/labeling_painter.cpp`)](https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling/blob/main/app/labeling_painter.cpp) : add a label selector as well as buttons for the pencil, bucket fill and pipette tools.
 
 # Labeling graph
 
