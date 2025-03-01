@@ -2,6 +2,23 @@ https://github.com/LIHPC-Computational-Geometry/validity-first-polycube-labeling
 
 To build and execute, see the README
 
+# Full, manual, hex-meshing pipeline
+
+```bash
+# tetrahedrization with Gmsh
+# https://gmsh.info/
+gmsh input.step -3 -format mesh -o tet.mesh -setnumber Mesh.CharacteristicLengthFactor 0.1
+# extract the surface, triangle mesh & store the triangle-to-tetra map for later
+./bin/extract_surface tet.mesh surface.obj surface_map.txt
+# run the labeling algorithm
+./bin/automatic_polycube surface.obj gui=false output=surface_labeling.txt
+# generate the per-tetrahedron-facet labeling using the triangle-to-tetra map
+./bin/volume_labeling surface_labeling.txt surface_map.txt volume_labelign.txt
+# simple polycube parametrization then HexEx (Lyon et al. 2016)
+# https://github.com/fprotais/polycube_withHexEx
+polycube tet.mesh volume_labelign.txt hex.mesh 1.0
+```
+
 # Graphical applications
 
 Geogram provides the [`Application`, `SimpleApplication` and `SimpleMeshApplication` classes](https://github.com/BrunoLevy/geogram/wiki/Applications#application-classes).
