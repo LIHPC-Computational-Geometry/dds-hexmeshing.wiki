@@ -4,9 +4,8 @@ dds-hexmeshing is a rewrite of [HexMeshWorkshop (last commit f219695)](https://g
 
 
 > [!WARNING]
-> The documentation is not ready yet.
-> 
-> Wait for my PhD to finish or dive into the code at your own risk.
+> I didn't have time to finish the documentation.
+> Contact me if you have questions, I'll try to remember.
 
 # Overview
 
